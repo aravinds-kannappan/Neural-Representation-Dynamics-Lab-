@@ -36,7 +36,7 @@ const people: Person[] = [
     name: "Aravind Kannappan",
     handle: "rv_kan0",
     role: "MS, NYU",
-    bio: "Recently graduated from NYU with an MS. Previously a Research Fellow at EleutherAI and SPAR working on mechanistic interpretability. Currently collaborating with Mahmoud on the lab's first paper.",
+    bio: "Recently graduated from NYU with an MS. Previously a Research Fellow at EleutherAI and SPAR working on mechanistic interpretability.",
     link: {
       label: "LinkedIn",
       href: "https://www.linkedin.com/in/aravindsankarkannappan/",
@@ -87,7 +87,7 @@ export default function PeoplePage() {
                   <div className="serif text-2xl text-ivory">{p.name}</div>
                   {p.handle && (
                     <div className="text-[11px] tracking-wider2 uppercase text-dim">
-                      @{p.handle}
+                      {p.handle}
                     </div>
                   )}
                 </div>
