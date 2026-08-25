@@ -18,6 +18,10 @@ const people: Person[] = [
     name: "Mahmoud Mannes",
     role: "Second year undergraduate",
     bio: "Conducting mechanistic interpretability research for nearly a year, with a focus on the internal representations of Vision Transformers.",
+    link: {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/mahmoud-mannes-34966a374/",
+    },
   },
   {
     name: "Parva Mehta",
@@ -28,6 +32,10 @@ const people: Person[] = [
     name: "Jiwon Jeong",
     role: "AI Research Engineer",
     bio: "M.S. in Artificial Intelligence, working mainly on NLP and LLMs. Previous research on LLM reasoning and commonsense QA, more recently on Transformer architecture and internals. Interested in APE vs. RoPE and how positional and spatial representations are formed inside ViTs.",
+    link: {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/jiwon-jeong-75951235b/",
+    },
   },
   {
     name: "Aravind Kannappan",
