@@ -27,6 +27,10 @@ const people: Person[] = [
     name: "Parva Mehta",
     role: "Third year undergraduate",
     bio: "Working on mechanistic interpretability of transformer internals, with papers in the NeurIPS Workshop pipeline. Familiar with ViT internals, probing, and ablation style causal work. Also working on a computer vision patent related project and an upcoming paper on distilled ViTs.",
+    link: {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/parva-mehta-6592a32a4/",
+    },
   },
   {
     name: "Jiwon Jeong",
