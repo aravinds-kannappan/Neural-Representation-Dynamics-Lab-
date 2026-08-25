@@ -24,7 +24,7 @@ export default function Home() {
             <p className="mt-8 max-w-xl text-base md:text-lg text-ivory/70 leading-relaxed">
               The Neural Representation Dynamics Lab studies how neural
               networks represent, transform, and use structured information
-              internally. Our current program is a mechanistic account of
+              internally. Our current research is a mechanistic account of
               positional representations in Vision Transformers.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
@@ -86,7 +86,7 @@ export default function Home() {
             </p>
             <p>
               Positional representations in Vision Transformers are our
-              initial case study. The broader program is concerned with the
+              initial case study. The broader research is concerned with the
               dynamics and structure of neural representations in general.
             </p>
           </div>
@@ -222,8 +222,8 @@ export default function Home() {
           <div>
             <div className="eyebrow">Interested?</div>
             <div className="serif text-2xl md:text-3xl text-ivory mt-3 max-w-xl">
-              We collaborate with researchers who want to develop their own
-              questions inside a shared program.
+              We collaborate with researchers who want to bring their own
+              questions and pursue them alongside ours.
             </div>
           </div>
           <Link

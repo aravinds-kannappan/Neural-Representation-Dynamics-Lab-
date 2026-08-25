@@ -8,7 +8,6 @@ export const metadata: Metadata = {
 
 type Person = {
   name: string;
-  handle?: string;
   role: string;
   bio: string;
   link?: { label: string; href: string };
@@ -17,13 +16,11 @@ type Person = {
 const people: Person[] = [
   {
     name: "Mahmoud Mannes",
-    handle: "Octacinth",
     role: "Second year undergraduate",
     bio: "Conducting mechanistic interpretability research for nearly a year, with a focus on the internal representations of Vision Transformers.",
   },
   {
     name: "Parva Mehta",
-    handle: "Parva",
     role: "Third year undergraduate",
     bio: "Working on mechanistic interpretability of transformer internals, with papers in the NeurIPS Workshop pipeline. Familiar with ViT internals, probing, and ablation style causal work. Also working on a computer vision patent related project and an upcoming paper on distilled ViTs.",
   },
@@ -34,7 +31,6 @@ const people: Person[] = [
   },
   {
     name: "Aravind Kannappan",
-    handle: "rv_kan0",
     role: "MS, NYU",
     bio: "Recently graduated from NYU with an MS. Previously a Research Fellow at EleutherAI and SPAR working on mechanistic interpretability.",
     link: {
@@ -83,14 +79,7 @@ export default function PeoplePage() {
                 <Initials name={p.name} />
               </div>
               <div className="min-w-0">
-                <div className="flex items-baseline flex-wrap gap-x-3 gap-y-1">
-                  <div className="serif text-2xl text-ivory">{p.name}</div>
-                  {p.handle && (
-                    <div className="text-[11px] tracking-wider2 uppercase text-dim">
-                      {p.handle}
-                    </div>
-                  )}
-                </div>
+                <div className="serif text-2xl text-ivory">{p.name}</div>
                 <div className="text-[11px] tracking-wider2 uppercase text-accent/80 mt-1">
                   {p.role}
                 </div>
